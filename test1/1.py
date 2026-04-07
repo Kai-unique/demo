@@ -52,8 +52,8 @@ def test_electronic_load():
         print("8. 关闭连接...")
         load.close()
         print("   连接已关闭")
-        
-        print("\n=== 测试完成 ===")
+        a = 5
+        print("")
         
     except Exception as e:
         print(f"测试过程中出现错误: {e}")
