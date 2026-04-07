@@ -53,6 +53,8 @@ def test_electronic_load():
         load.close()
         print("   连接已关闭")
         a = 5
+        b = 10
+        print(a+b)
         print("")
         
     except Exception as e:
